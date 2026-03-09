@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;600;700&family=Cinzel:wght@700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Assistant", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Cinzel", serif;
+  
+  --color-usa-red: #B22234;
+  --color-usa-blue: #3C3B6E;
+  --color-usa-white: #FFFFFF;
+}
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900 font-sans;
+    direction: rtl;
+  }
+}
+
+.usa-gradient {
+  background: linear-gradient(135deg, var(--color-usa-blue) 0%, #1a1a3a 100%);
+}
+
+.star-pattern {
+  background-image: radial-gradient(circle, rgba(255,255,255,0.1) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
